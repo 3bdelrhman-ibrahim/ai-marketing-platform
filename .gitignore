@@ -1,0 +1,47 @@
+# ---- Secrets (never commit) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*-adminsdk-*.json
+service-account*.json
+credentials*.json
+
+# ---- Python ----
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ---- Databases / local data ----
+*.db
+*.sqlite
+*.sqlite3
+backend/storage/
+backend/app/services/media/
+
+# ---- Node / Next.js ----
+node_modules/
+.next/
+out/
+build/
+dist/
+npm-debug.log*
+yarn-error.log*
+
+# ---- OS / Editors ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# ---- Logs ----
+*.log
+dev.log

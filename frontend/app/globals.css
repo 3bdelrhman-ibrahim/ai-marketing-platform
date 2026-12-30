@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f6f7fb;
+}
+
+body {
+  background: var(--bg);
+  color: #0f172a;
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white; }
+  .print-block { border: none !important; box-shadow: none !important; }
+}
+
+* { scrollbar-width: thin; }
